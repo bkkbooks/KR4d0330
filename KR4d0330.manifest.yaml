@@ -26,11 +26,11 @@ assets:
   - {seq: 3, filename: KR4d0330_003.yaml, hash: 'sha256:6ddbdba06a8219a5f03f9ad7c29520eb2e547cc6ada45ebdf2f75932f82be6ab'}
   - {seq: 4, filename: KR4d0330_004.yaml, hash: 'sha256:3b1ae805e0e5e4586c6d0561756096d21be6ec929c8e499fdce0c2d5251a0e13'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR4d0330_000.markers.yaml, hash: 'sha256:18ee23b8d38fdfe3b1baa1951ee563ea0c42912011d6814b015c02a7e5295d1b'}
-  - {seq: 1, role: markers, filename: assets/KR4d0330_001.markers.yaml, hash: 'sha256:415af3c1805ddf5f3d5ab91313c3582c6766e249a7f8d46dc556b04859ba9742'}
-  - {seq: 2, role: markers, filename: assets/KR4d0330_002.markers.yaml, hash: 'sha256:0cb335c598f411f824f51492ed9671659f6abb08c5dbc50989eef27ac55d1f9c'}
+  - {seq: 0, role: markers, filename: assets/KR4d0330_000.markers.yaml, hash: 'sha256:fa45f9bcf707bad9098630627e36eaf148193486baa900721b41dcf288e60cf7'}
+  - {seq: 1, role: markers, filename: assets/KR4d0330_001.markers.yaml, hash: 'sha256:46e752b9eb39b216898a3c96ed7fd45e778b49014624bd1ef506bc799dd8e55f'}
+  - {seq: 2, role: markers, filename: assets/KR4d0330_002.markers.yaml, hash: 'sha256:986ce68d31b9565003edf8c12a9e807913600c8254c7fa136a6fe4556adb6942'}
   - {seq: 3, role: markers, filename: assets/KR4d0330_003.markers.yaml, hash: 'sha256:a2c36cef6851350c0c1fe394b25b14ad4927c67b6fbab6ac35298e198d2a98c6'}
-  - {seq: 4, role: markers, filename: assets/KR4d0330_004.markers.yaml, hash: 'sha256:00b5114e01930feec5eb50df899450d99950c99d0d2fa9d524e04675789fd03b'}
+  - {seq: 4, role: markers, filename: assets/KR4d0330_004.markers.yaml, hash: 'sha256:4d82d9b1f79b823e9741435e1c2bf0d59ddbb9a81e220f50078f9bafd58af12f'}
 table_of_contents:
 - ref:
     seq: 0
@@ -92,7 +92,7 @@ table_of_contents:
   label: 卷四
   type: section
   level: 1
-hash: sha256:2c40a4e6c4ae07718169d84886878b77f32e94f6c0db29a1eaabd984b901b6aa
+hash: sha256:0d563afdbf8923702084625cb888508646658d7ecac46056e9078ff148222349
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
